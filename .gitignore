@@ -5,7 +5,6 @@ __pycache__/
 .venv/
 venv/
 env/
-.env
 
 # Logs and databases
 *.log
@@ -16,7 +15,6 @@ env/
 Thumbs.db
 
 # IDEs
-.vscode/
 .idea/
 
 # Testing and Coverage
@@ -25,3 +23,9 @@ Thumbs.db
 htmlcov/
 .mypy_cache/
 .ruff_cache/
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
+node_modules
