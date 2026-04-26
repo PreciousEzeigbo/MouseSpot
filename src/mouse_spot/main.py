@@ -15,6 +15,8 @@ from mouse_spot.controller import check_dependencies
 from mouse_spot.overlay import OverlayWindow
 from mouse_spot.tracker import CameraTracker
 
+import utils.transport
+import utils.session
 __all__ = ["main"]
 
 log = logging.getLogger("mouse_spot")
